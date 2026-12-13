@@ -1,0 +1,15 @@
+# The knowledge base is its own repository; this repository only ignores it.
+_knowledge/
+
+# Build output goes to dist/; keep only the newest builds, do not commit old zips.
+dist/*.zip
+*.zip
+
+# Runtime logs / diagnostics
+apply.log
+*.log
+diagnostics/
+
+# macOS
+.DS_Store
+**/.DS_Store

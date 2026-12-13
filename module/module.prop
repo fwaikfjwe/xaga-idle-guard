@@ -1,0 +1,6 @@
+id=xaga-idle-guard
+name=Xaga Idle Guard
+version=v1.0.0
+versionCode=10000
+author=fwaikfjwe
+description=关闭 WiFi 802.11k 的 RRM Beacon；修复 PowerHAL 空转。

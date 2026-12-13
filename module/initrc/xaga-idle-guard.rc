@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Injected into init by KernelSU / SukiSU.
+# Bind mount during post-fs-data, before conninfra_loader / wlan_drv insmod.
+on post-fs-data
+    start xaga-idle-guard
+
+service xaga-idle-guard /system/bin/sh /data/adb/modules/xaga-idle-guard/bin/apply.sh
+    user root
+    group root
+    seclabel u:r:ksu:s0
+    oneshot
+    disabled
